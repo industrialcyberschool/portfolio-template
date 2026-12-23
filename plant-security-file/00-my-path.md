@@ -13,7 +13,7 @@
 
 ## My placement checks
 
-A placement check has 10 questions. With 8 or more right, you skip that module.
+A placement check has 10 questions. With 8 or more right, you skip that module; the networking and security fundamentals checks also name questions you must get right.
 
 Delete the rows of the other paths, so that only your path's row is left. If you miss a check, you start with that module instead.
 
