@@ -1,6 +1,6 @@
 # My path through the course
 
-<!-- This is the try-it of the course's path episode in module M01. Fill it in, then commit it. -->
+<!-- This is the try-it of the course's path episode in module M01. Fill it in and save it (commit it, if you use Git). -->
 
 ## My path
 
@@ -9,21 +9,23 @@
 - [ ] **C · From zero:** you start with neither, and you take everything in order.
 - [ ] **D · From pentesting:** you know offensive security, and you learn to work safely in a plant.
 
-**Why this path, in one sentence:** <for example "I run a SOC, and I need to understand what our OT alerts mean.">
+**What I already know and what I need to learn, in one sentence:** <for example "I run a SOC, and I need to understand what our OT alerts mean.">
 
 ## My placement checks
 
 A placement check has 10 questions. With 8 or more right, you skip that module.
 
-| Path | Placement checks to take |
-|---|---|
-| A and D | M00 after lab flag 1, and M04 and M05 when they come up |
-| B | M00, M02 and M03 |
-| C | None: take everything in order |
+Delete the rows of the other paths, so that only your path's row is left. If you miss a check, you start with that module instead.
+
+| Path | Placement checks to take | If you pass, start with |
+|---|---|---|
+| A and D | Toolbox (M00) after lab flag 1; networking (M04) and security fundamentals (M05) when they come up | Automation fundamentals (M02) |
+| B | Toolbox (M00), automation fundamentals (M02) and PLC programming (M03), after lab flag 1 | Networking (M04) |
+| C | None: take everything in order | Toolbox (M00) |
 
 | Module | Taken on | Score | Skip or take |
 |---|---|---|---|
-| <M00> | <date> | </10> | <skip or take> |
+| <Toolbox (M00)> | <date> | </10> | <skip or take> |
 
 ## Lab flag 1
 
