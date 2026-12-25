@@ -13,7 +13,7 @@
 
 ## My placement checks
 
-A placement check has 10 questions. With 8 or more right, you skip that module; the networking and security fundamentals checks also name questions you must get right.
+Each placement check states its own pass mark and the questions that you must get right; with a pass, you skip that module.
 
 Delete the rows of the other paths, so that only your path's row is left. If you miss a check, you start with that module instead.
 
@@ -25,7 +25,7 @@ Delete the rows of the other paths, so that only your path's row is left. If you
 
 | Module | Taken on | Score | Skip or take |
 |---|---|---|---|
-| <Toolbox (M00)> | <date> | </10> | <skip or take> |
+| <Toolbox (M00)> | <date> | <score / questions> | <skip or take> |
 
 ## Lab flag 1
 
